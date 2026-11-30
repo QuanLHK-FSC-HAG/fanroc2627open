@@ -1,0 +1,8 @@
+# FAnRoC 2627 Open
+
+Site giới thiệu cuộc thi FPT Schools AI & Robotics Challenge 2026–2027 — **Hạng mục Mở rộng**, dành cho các trường ngoài hệ thống FPT Schools (học sinh lớp 3–9 trên toàn quốc).
+
+- Đơn vị tổ chức: Trường TH, THCS & THPT FPT Hậu Giang
+- Chủ đề: "Thanh Hoả (Cyan Flames)"
+- Hạn đăng ký: 05/12/2026
+- Trang web tĩnh (1 file `index.html` duy nhất, deploy trực tiếp trên Vercel).
