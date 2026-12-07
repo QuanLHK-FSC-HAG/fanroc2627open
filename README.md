@@ -4,7 +4,7 @@ Site giới thiệu cuộc thi FPT Schools AI & Robotics Challenge 2026–2027 �
 
 - Đơn vị tổ chức: Trường TH, THCS & THPT FPT Hậu Giang
 - Chủ đề: "Thanh Hoả (Cyan Flames)"
-- Hạn đăng ký: 12/12/2026
+- Hạn đăng ký: 20h 09/12/2026
 - Tập huấn đợt 1: lịch do BTC cập nhật trong tháng 12/2026
 - Số đội mỗi trường: số phân hiệu × 5
 - Trang web tĩnh (1 file `index.html` duy nhất, deploy trực tiếp trên Vercel).
