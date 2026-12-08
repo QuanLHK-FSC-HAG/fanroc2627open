@@ -176,7 +176,6 @@
   tbody tr:last-child td{border-bottom:none}
   tbody tr:hover td{background:var(--fill-subtle)}
   td.num,th.num{text-align:right;white-space:nowrap}
-  .prize{font-weight:700;color:var(--orange);white-space:nowrap}
   @media (max-width:640px){
     .tw{border:none;overflow:visible}
     table,tbody,tr,td{display:block;width:100%}
@@ -397,23 +396,6 @@
   @media (max-width:560px){ .fn-2,.fn-3{width:100%} }
   .fn-note{font-size:13px;color:var(--ink-soft);margin:2px 0 0}
 
-  /* ---------- DASHBOARD: prize cards ---------- */
-  .prize-grid{display:grid;grid-template-columns:1fr;gap:10px;margin:12px 0 6px}
-  @media (min-width:640px){ .prize-grid{grid-template-columns:repeat(2,1fr)} }
-  @media (min-width:1000px){ .prize-grid{grid-template-columns:repeat(3,1fr)} }
-  .prize-card{background:var(--fill-subtle);border:1px solid var(--stroke);border-radius:var(--r-card);padding:16px 18px}
-  .prize-card.top{border-color:rgba(242,101,34,.55);background:rgba(242,101,34,.07)}
-  .prize-card .pname{font-size:14.5px;font-weight:700;line-height:1.35;min-height:2.6em}
-  .prize-card .pcount{display:inline-block;font-size:12px;font-weight:700;color:var(--blue);background:var(--chip);border-radius:999px;padding:2px 9px;margin-left:6px;vertical-align:2px;white-space:nowrap}
-  @media (prefers-color-scheme: dark){ .prize-card .pcount{color:#4CC2FF} }
-  .schol{margin-top:9px}
-  .schol .sl{display:flex;justify-content:space-between;font-size:12.5px;color:var(--ink-soft);margin-bottom:4px}
-  .schol .sl b{color:var(--green);font-size:13.5px}
-  .schol .strack{height:8px;border-radius:99px;background:rgba(128,128,128,.22);overflow:hidden}
-  .schol .sfill{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#128A3E,var(--green));transition:width 1s cubic-bezier(.22,.8,.3,1)}
-  .in .schol .sfill{width:var(--w)}
-  .schol.none .sl b{color:var(--ink-soft)}
-
   /* ---------- DASHBOARD: roadmap cards ---------- */
   .road{display:grid;grid-template-columns:1fr;gap:10px;margin:16px 0 6px}
   @media (min-width:640px){ .road{grid-template-columns:repeat(2,1fr)} }
@@ -559,7 +541,7 @@
   footer{max-width:1180px;margin:6px auto 0;padding:20px 20px 30px;color:var(--ink-soft);font-size:13.5px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:flex-end}
   .hidden-by-search{display:none !important}
   mark{background:#FFE58A;color:#122A3A;border-radius:3px;padding:0 1px}
-  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} .btn,details summary::after,.bar-fill,.schol .sfill,.road-track i,.jpill,.jdip,.jpk{transition:none} .open-display,.jm-step,.jm-peak,.jm-dip,.jm-end{animation:none;opacity:1;transform:none} }
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} .btn,details summary::after,.bar-fill,.road-track i,.jpill,.jdip,.jpk{transition:none} .open-display,.jm-step,.jm-peak,.jm-dip,.jm-end{animation:none;opacity:1;transform:none} }
 </style>
 </head>
 <body>
@@ -631,7 +613,6 @@
         <a href="#robotics">Bảng Robotics</a>
         <a href="#drone">Bảng Drone Soccer</a>
         <a href="#lo-trinh">Lộ trình tổ chức</a>
-        <a href="#giai-thuong">Giải thưởng</a>
         <a href="#tai-lieu">Luật đấu &amp; tài liệu</a>
         <a href="#mo-phong">Mô phỏng &amp; tài khoản</a>
         <a href="#hoi-dap">Hỏi – đáp</a>
@@ -665,8 +646,8 @@
         <div class="fact"><b>Số đội đăng ký mỗi trường</b><span>= số phân hiệu × 5 đội — ví dụ: 3 phân hiệu → tối đa 15 đội</span></div>
       </div>
       <div class="kpi-band anim">
-        <div class="kpi o"><span class="knum"><span data-count="100">0</span>%</span><span class="klab">Học bổng cao nhất — Giải Đặc biệt Chung kết toàn quốc</span></div>
-        <div class="kpi"><span class="knum"><span data-count="31">0</span> giải</span><span class="klab">Giải thưởng ở cấp cơ sở và Chung kết toàn quốc</span></div>
+        <div class="kpi o"><span class="knum">Top <span data-count="20">0</span></span><span class="klab">Đội Robotics vào Chung kết cơ sở sau vòng loại mô phỏng</span></div>
+        <div class="kpi"><span class="knum">Top <span data-count="2">0</span></span><span class="klab">Đội Robotics của cơ sở đi Chung kết toàn quốc</span></div>
         <div class="kpi"><span class="knum"><span data-count="6">0</span> giai đoạn</span><span class="klab">Lộ trình từ đăng ký (11/2026) đến Chung kết toàn quốc (3/2027)</span></div>
         <div class="kpi g"><span class="knum">27/02/2027</span><span class="klab">Chung kết cơ sở tại <b>Trường TH, THCS &amp; THPT FPT Hậu Giang</b></span></div>
       </div>
@@ -833,7 +814,7 @@
       <ul>
         <li>Tổ chức các vòng thi, cung cấp tài liệu đào tạo; chấm điểm công bằng, minh bạch.</li>
         <li>Bảo mật thông tin cá nhân học sinh theo pháp luật; dùng thông tin, hình ảnh đúng mục đích và có sự đồng ý hợp lệ.</li>
-        <li>Có quyền hủy kết quả, thu hồi giải, loại đội gian lận hoặc vi phạm thể lệ; điều chỉnh thể lệ, lịch trình khi cần. Tranh chấp do BTC giải quyết, quyết định của BTC là cuối cùng.</li>
+        <li>Có quyền hủy kết quả, loại đội gian lận hoặc vi phạm thể lệ; điều chỉnh thể lệ, lịch trình khi cần. Tranh chấp do BTC giải quyết, quyết định của BTC là cuối cùng.</li>
       </ul>
     </div>
   </section>
@@ -1242,48 +1223,6 @@
           <div class="road-card g"><span class="rstep">6</span><span class="rdate">26–27/03/2027</span><b class="rname">Chung kết toàn quốc</b><p>Chỉ bảng Robotics — Top 2 của cơ sở, thi tại FSC Bắc Giang.</p></div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section id="giai-thuong">
-    <div class="card">
-      <span class="kicker">Giải thưởng</span>
-      <h2>Giải thưởng &amp; học bổng</h2>
-      <p class="lead">Giải cấp cơ sở cho cả hai bảng; giải Chung kết toàn quốc chỉ cho bảng Robotics. Học bổng trao cho <strong>mỗi thành viên trong đội</strong>.</p>
-      <div class="kpi-band anim">
-        <div class="kpi o"><span class="knum"><span data-count="2">0</span> cấp</span><span class="klab">Cấp thi — <b>cơ sở + Chung kết toàn quốc</b></span></div>
-        <div class="kpi"><span class="knum"><span data-count="31">0</span> giải</span><span class="klab">Tổng số giải — 19 giải cơ sở + 12 giải toàn quốc</span></div>
-        <div class="kpi g"><span class="knum"><span data-count="100">0</span>%</span><span class="klab">Học bổng cao nhất — Giải Đặc biệt Chung kết toàn quốc</span></div>
-        <div class="kpi o"><span class="knum"><span data-count="2">0</span> bảng</span><span class="klab">Bảng thi — <b>Robotics &amp; Drone Soccer</b></span></div>
-      </div>
-
-      <h3>Cấp cơ sở — Bảng Robotics <span class="tag">10 giải</span></h3>
-      <div class="prize-grid anim">
-        <div class="prize-card top"><span class="pname">Giải Nhất<span class="pcount">× 1 giải</span></span><div class="schol"><div class="sl"><span>Học bổng toàn cấp học</span><b>30%</b></div><div class="strack"><span class="sfill" style="--w:30%"></span></div></div></div>
-        <div class="prize-card"><span class="pname">Giải Nhì<span class="pcount">× 2 giải</span></span><div class="schol"><div class="sl"><span>Học bổng toàn cấp học</span><b>20%</b></div><div class="strack"><span class="sfill" style="--w:20%"></span></div></div></div>
-        <div class="prize-card"><span class="pname">Giải Ba<span class="pcount">× 2 giải</span></span><div class="schol"><div class="sl"><span>Học bổng toàn cấp học</span><b>10%</b></div><div class="strack"><span class="sfill" style="--w:10%"></span></div></div></div>
-        <div class="prize-card"><span class="pname">Giải Khuyến khích<span class="pcount">× 4 giải</span></span><div class="schol none"><div class="sl"><span>Học bổng</span><b>—</b></div><div class="strack"><span class="sfill" style="--w:0%"></span></div></div></div>
-        <div class="prize-card"><span class="pname">Giải phụ — Video giới thiệu được bình chọn nhiều nhất<span class="pcount">× 1 giải</span></span><div class="schol none"><div class="sl"><span>Học bổng</span><b>—</b></div><div class="strack"><span class="sfill" style="--w:0%"></span></div></div></div>
-      </div>
-
-      <h3>Cấp cơ sở — Bảng Drone Soccer <span class="tag">9 giải</span></h3>
-      <div class="prize-grid anim">
-        <div class="prize-card top"><span class="pname">Giải Nhất<span class="pcount">× 1 giải</span></span><div class="schol"><div class="sl"><span>Học bổng toàn cấp học</span><b>30%</b></div><div class="strack"><span class="sfill" style="--w:30%"></span></div></div></div>
-        <div class="prize-card"><span class="pname">Giải Nhì<span class="pcount">× 2 giải</span></span><div class="schol"><div class="sl"><span>Học bổng toàn cấp học</span><b>20%</b></div><div class="strack"><span class="sfill" style="--w:20%"></span></div></div></div>
-        <div class="prize-card"><span class="pname">Giải Ba<span class="pcount">× 2 giải</span></span><div class="schol"><div class="sl"><span>Học bổng toàn cấp học</span><b>10%</b></div><div class="strack"><span class="sfill" style="--w:10%"></span></div></div></div>
-        <div class="prize-card"><span class="pname">Giải Khuyến khích<span class="pcount">× 4 giải</span></span><div class="schol none"><div class="sl"><span>Học bổng</span><b>—</b></div><div class="strack"><span class="sfill" style="--w:0%"></span></div></div></div>
-      </div>
-
-      <h3>Chung kết toàn quốc — Bảng Robotics <span class="tag orange">12 giải</span></h3>
-      <div class="prize-grid anim">
-        <div class="prize-card top"><span class="pname">Giải Đặc biệt — Seymour Papert Inspirer Award<span class="pcount">× 1 giải</span></span><div class="schol"><div class="sl"><span>Học bổng toàn cấp học</span><b>100%</b></div><div class="strack"><span class="sfill" style="--w:100%"></span></div></div></div>
-        <div class="prize-card"><span class="pname">Giải Nhất — Robotics Excellence Award<span class="pcount">× 1 giải</span></span><div class="schol"><div class="sl"><span>Học bổng toàn cấp học</span><b>70%</b></div><div class="strack"><span class="sfill" style="--w:70%"></span></div></div></div>
-        <div class="prize-card"><span class="pname">Giải Nhì — Robotics Outstanding Award<span class="pcount">× 1 giải</span></span><div class="schol"><div class="sl"><span>Học bổng toàn cấp học</span><b>50%</b></div><div class="strack"><span class="sfill" style="--w:50%"></span></div></div></div>
-        <div class="prize-card"><span class="pname">Giải Ba — Robotics Innovation Award<span class="pcount">× 1 giải</span></span><div class="schol"><div class="sl"><span>Học bổng toàn cấp học</span><b>50%</b></div><div class="strack"><span class="sfill" style="--w:50%"></span></div></div></div>
-        <div class="prize-card"><span class="pname">Giải Khuyến khích — Robotics Rising Star Award<span class="pcount">× 3 giải</span></span><div class="schol none"><div class="sl"><span>Học bổng</span><b>—</b></div><div class="strack"><span class="sfill" style="--w:0%"></span></div></div></div>
-        <div class="prize-card"><span class="pname">Giải phụ Robotics<span class="pcount">× 5 giải</span></span><div class="schol none"><div class="sl"><span>Học bổng</span><b>—</b></div><div class="strack"><span class="sfill" style="--w:0%"></span></div></div></div>
-      </div>
-      <div class="callout"><b>Lưu ý về học bổng:</b> học bổng trao cho mỗi thành viên trong đội, tất cả các thành viên đều được hưởng khi đăng ký nhập học tại FPT Schools.</div>
     </div>
   </section>
 
